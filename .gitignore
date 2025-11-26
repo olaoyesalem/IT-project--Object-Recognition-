@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Model files (large files)
+models/*.weights
+
+# Output files
+output/*.jpg
+output/*.png
+output/*.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/*.jpg
+data/*.png
+data/*.mp4
+
+# Keep dataset README but ignore other data artifacts (extend above patterns)
+data/*
+!data/README.md
+
+# Reports / analytics artifacts
+output/reports/*.json
+output/reports/*.csv
+
+# Logs
+*.log
+object_detection.log
+
+# Additional output artifacts
+output/*.json
+output/*.csv
+
+# Optional: ignore ONNX models (uncomment if you don't want to commit them)
+# models/*.onnx
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.nox/
+.tox/
+.ruff_cache/
+.cache/
+
+# Coverage & test artifacts
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+config.local.yaml
+
+# Jupyter / notebooks (if added later)
+.ipynb_checkpoints/
+
+# Mac metadata (already partly covered)
+.AppleDouble
+._*

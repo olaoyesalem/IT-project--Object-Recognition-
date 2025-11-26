@@ -1,0 +1,141 @@
+# Object Detection Configuration
+
+# Model Settings
+model:
+  # Directory containing model files
+  models_dir: "models"
+  
+  # Model file names
+  weights: "yolov3.weights"
+  config: "yolov3.cfg"
+  names: "coco.names"
+  
+  # Use GPU acceleration (requires OpenCV with CUDA)
+  use_gpu: false
+
+# Detection Parameters
+detection:
+  # Minimum confidence threshold (0.0 - 1.0)
+  # Higher values = fewer but more confident detections
+  confidence_threshold: 0.5
+  
+  # Non-maximum suppression threshold (0.0 - 1.0)
+  # Controls overlapping box suppression
+  nms_threshold: 0.4
+
+# Tracking Settings
+tracking:
+  # Enable object tracking across frames
+  enabled: true
+  
+  # Maximum frames an object can be missing before deregistration
+  max_disappeared: 30
+  
+  # Maximum distance (pixels) for matching objects between frames
+  max_distance: 50
+  
+  # Show motion trails
+  show_trails: true
+  
+  # Length of motion trail
+  trail_length: 10
+
+# Video Processing
+video:
+  # Show progress during processing
+  show_progress: true
+  
+  # Process every Nth frame (1 = process all frames)
+  frame_skip: 1
+  
+  # Output video codec (mp4v, XVID, MJPG, etc.)
+  codec: "mp4v"
+  
+  # Save processed video
+  save_video: true
+
+# Analytics
+analytics:
+  # Generate analytics report
+  enabled: true
+  
+  # Save detection statistics
+  save_stats: true
+  
+  # Export formats (json, csv, both)
+  export_format: "both"
+  
+  # Output directory for reports
+  output_dir: "output/reports"
+
+# Visualization
+visualization:
+  # Draw bounding boxes
+  draw_boxes: true
+  
+  # Font scale for labels
+  font_scale: 0.5
+  
+  # Line thickness for boxes
+  box_thickness: 2
+  
+  # Show confidence scores
+  show_confidence: true
+  
+  # Show frame counter
+  show_frame_counter: true
+  
+  # Show FPS counter
+  show_fps: true
+
+# Output
+output:
+  # Default output directory
+  output_dir: "output"
+  
+  # Save screenshots
+  save_screenshots: true
+  
+  # Screenshot directory
+  screenshot_dir: "output/screenshots"
+
+# Logging
+logging:
+  # Log level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+  level: "INFO"
+  
+  # Log file path
+  log_file: "object_detection.log"
+  
+  # Log to console
+  console: true
+  
+  # Log to file
+  file: true
+
+# Performance
+performance:
+  # Input image size for YOLO (416, 320, 608)
+  # Smaller = faster but less accurate
+  input_size: 416
+  
+  # Enable multi-threading
+  multi_threading: false
+  
+  # Number of threads (if multi_threading enabled)
+  num_threads: 4
+
+# Filters
+filters:
+  # Only detect specific classes (empty = all classes)
+  # Example: ["person", "car", "dog"]
+  include_classes: []
+  
+  # Exclude specific classes
+  exclude_classes: []
+  
+  # Minimum object size (pixels)
+  min_object_size: 20
+  
+  # Maximum object size (pixels, 0 = no limit)
+  max_object_size: 0
